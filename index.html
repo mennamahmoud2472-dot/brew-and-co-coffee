@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew & Co. — Coffee House</title>
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#hero">Brew <span style="color:#fff">&</span> Co.</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <i class="bi bi-list text-white fs-4"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reservation">Contact</a></li>
+        </ul>
+        <a href="#reservation" class="btn btn-book ms-lg-3 mt-2 mt-lg-0">Book a Table</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <section id="hero">
+    <div class="container position-relative" style="z-index:1">
+      <div class="row">
+        <div class="col-lg-8 col-xl-7">
+          <p class="hero-tagline fade-up">Est. 2018 · Cairo, Egypt</p>
+          <h1 class="hero-title fade-up">Where Every<br/>Sip Tells a<br/><em>Story.</em></h1>
+          <p class="hero-desc fade-up">Handcrafted brews, cozy corners, and moments worth savoring. Your daily escape from the ordinary.</p>
+          <div class="d-flex flex-wrap gap-3 fade-up">
+            <a href="#menu" class="btn-hero-primary">Explore Menu</a>
+            <a href="#reservation" class="btn-hero-outline">Reserve a Table</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="bi bi-chevron-double-down"></i>
+    </div>
+  </section>
+
+
+  <section id="features">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4 fade-up">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-cup-hot-fill"></i></div>
+            <h4>Fresh Roasts</h4>
+            <p>Single-origin beans, freshly roasted in-house every morning for the perfect cup.</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-up">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-house-heart-fill"></i></div>
+            <h4>Cozy Atmosphere</h4>
+            <p>Warm corners, soft lighting, and a vibe that makes you want to stay forever.</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-up">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+            <h4>Fast Service</h4>
+            <p>We respect your time. Quick, quality service without compromising the craft.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="menu">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-lg-6 fade-up">
+          <p class="section-label">Our Offerings</p>
+          <h2 class="section-title">Crafted With<br/>Passion</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">From velvety espresso to refreshing cold brews — every item on our menu is made with premium ingredients and a whole lot of love.</p>
+        </div>
+      </div>
+
+      <ul class="nav menu-tabs mb-4 fade-up" id="menuTab" role="tablist">
+        <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#hot">Hot Drinks</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#cold">Cold Drinks</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#food">Food</button></li>
+      </ul>
+
+      <div class="tab-content">
+   
+        <div class="tab-pane fade show active" id="hot">
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=400&q=80" alt="Espresso">
+                <div class="menu-card-body">
+                  <h5>Classic Espresso</h5>
+                  <p>Double shot, rich crema</p>
+                  <span class="menu-price">EGP 55</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80" alt="Cappuccino">
+                <div class="menu-card-body">
+                  <h5>Cappuccino</h5>
+                  <p>Velvety milk foam, balanced</p>
+                  <span class="menu-price">EGP 75</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Latte">
+                <div class="menu-card-body">
+                  <h5>Caramel Latte</h5>
+                  <p>Smooth caramel drizzle</p>
+                  <span class="menu-price">EGP 85</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400&q=80" alt="Mocha">
+                <div class="menu-card-body">
+                  <h5>Dark Mocha</h5>
+                  <p>Espresso + dark chocolate</p>
+                  <span class="menu-price">EGP 90</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      
+        <div class="tab-pane fade" id="cold">
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=400&q=80" alt="Cold Brew">
+                <div class="menu-card-body">
+                  <h5>Cold Brew</h5>
+                  <p>Steeped 18 hours, smooth</p>
+                  <span class="menu-price">EGP 80</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1506459225024-1428097a7e18?w=400&q=80" alt="Iced Latte">
+                <div class="menu-card-body">
+                  <h5>Iced Vanilla Latte</h5>
+                  <p>House vanilla, extra cold</p>
+                  <span class="menu-price">EGP 90</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=400&q=80" alt="Frappe">
+                <div class="menu-card-body">
+                  <h5>Mocha Frappé</h5>
+                  <p>Blended, topped with cream</p>
+                  <span class="menu-price">EGP 100</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&q=80" alt="Matcha">
+                <div class="menu-card-body">
+                  <h5>Iced Matcha</h5>
+                  <p>Ceremonial grade, oat milk</p>
+                  <span class="menu-price">EGP 95</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="tab-pane fade" id="food">
+          <div class="row g-4">
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=400&q=80" alt="Croissant">
+                <div class="menu-card-body">
+                  <h5>Butter Croissant</h5>
+                  <p>Flaky, freshly baked daily</p>
+                  <span class="menu-price">EGP 55</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&q=80" alt="Cake">
+                <div class="menu-card-body">
+                  <h5>Coffee Cake Slice</h5>
+                  <p>House-made, moist & rich</p>
+                  <span class="menu-price">EGP 70</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400&q=80" alt="Avocado Toast">
+                <div class="menu-card-body">
+                  <h5>Avocado Toast</h5>
+                  <p>Sourdough, poached egg</p>
+                  <span class="menu-price">EGP 120</span>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-6 col-lg-3 fade-up">
+              <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1490323948395-3c61b0c74e66?w=400&q=80" alt="Bagel">
+                <div class="menu-card-body">
+                  <h5>Cream Cheese Bagel</h5>
+                  <p>Toasted, herb cream cheese</p>
+                  <span class="menu-price">EGP 95</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+     
+        <div class="col-lg-5 fade-up">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&q=80" alt="About Brew & Co.">
+            <div class="about-badge">
+              <span>8+</span>
+              <span>Years</span>
+            </div>
+          </div>
+        </div>
+
+      
+        <div class="col-lg-7 fade-up ps-lg-5">
+          <p class="section-label">Our Story</p>
+          <h2 class="section-title">More Than Just<br/>a Coffee Shop</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc mb-4">
+            Brew & Co. was born from a simple belief — that a great cup of coffee has the power to transform your day. Since 2018, we've been Cairo's favorite corner for slow mornings, creative afternoons, and meaningful conversations.
+          </p>
+          <p class="section-desc mb-5">
+            We source our beans ethically from farms across Ethiopia, Colombia, and Guatemala, and roast them fresh on-site. Every drink is a craft. Every visit, a memory.
+          </p>
+
+         
+          <div class="row g-4">
+            <div class="col-auto">
+              <div class="stat-box">
+                <div class="num">12K+</div>
+                <div class="lbl">Happy Customers</div>
+              </div>
+            </div>
+            <div class="col-auto">
+              <div class="stat-box">
+                <div class="num">40+</div>
+                <div class="lbl">Menu Items</div>
+              </div>
+            </div>
+            <div class="col-auto">
+              <div class="stat-box">
+                <div class="num">3</div>
+                <div class="lbl">Branches</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="testimonials">
+    <div class="container">
+
+      <div class="row mb-5 justify-content-center text-center">
+        <div class="col-lg-6 fade-up">
+          <p class="section-label">What People Say</p>
+          <h2 class="section-title">Loved By Our<br/>Community</h2>
+          <div class="section-divider mx-auto"></div>
+        </div>
+      </div>
+
+ 
+      <div id="testimonialCarousel" class="carousel slide fade-up" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="row g-4 justify-content-center">
+              <div class="col-md-6 col-lg-4">
+                <div class="testimonial-card">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <p>"The best cold brew I've ever had in Cairo. I come here every single morning — it's part of my routine now."</p>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sara" class="author-avatar">
+                    <div>
+                      <div class="author-name">Sara Ahmed</div>
+                      <div class="author-title">Graphic Designer</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="testimonial-card">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <p>"Perfect place to work from. Great wifi, amazing vibes, and the staff always remember my order. Highly recommend!"</p>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Karim" class="author-avatar">
+                    <div>
+                      <div class="author-name">Karim Hassan</div>
+                      <div class="author-title">Freelance Developer</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4 d-none d-lg-block">
+                <div class="testimonial-card">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+                  <p>"The avocado toast + oat milk latte combo is life-changing. The interiors are gorgeous too — very Instagrammable."</p>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Nour" class="author-avatar">
+                    <div>
+                      <div class="author-name">Nour El-Din</div>
+                      <div class="author-title">Food Blogger</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="row g-4 justify-content-center">
+              <div class="col-md-6 col-lg-4">
+                <div class="testimonial-card">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <p>"I hosted a small team meeting here and it was perfect. The reservation process was smooth and the team was so accommodating."</p>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Omar" class="author-avatar">
+                    <div>
+                      <div class="author-name">Omar Saeed</div>
+                      <div class="author-title">Product Manager</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-lg-4">
+                <div class="testimonial-card">
+                  <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                  <p>"Every cake here tastes homemade. You can tell they actually care about quality. Becoming a regular was inevitable."</p>
+                  <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/55.jpg" alt="Layla" class="author-avatar">
+                    <div>
+                      <div class="author-name">Layla Mansour</div>
+                      <div class="author-title">Pastry Enthusiast</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+     <div class="d-flex justify-content-center gap-2 mt-4">
+          <button class="carousel-btn" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+            <i class="bi bi-arrow-left"></i>
+          </button>
+          <button class="carousel-btn" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+            <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="reservation">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7 text-center mb-5 fade-up">
+          <p class="section-label">Reserve Your Spot</p>
+          <h2 class="section-title">Book a Table</h2>
+          <div class="section-divider mx-auto"></div>
+          <p class="section-desc">Secure your perfect corner at Brew & Co. We'll have everything ready for you.</p>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8 fade-up">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="Your name" />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="+20 1XX XXX XXXX" />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Date</label>
+              <input type="date" class="form-control" />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Time</label>
+              <input type="time" class="form-control" />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Number of Guests</label>
+              <select class="form-select">
+                <option>1 Person</option>
+                <option>2 People</option>
+                <option>3 – 4 People</option>
+                <option>5 – 6 People</option>
+                <option>7+ People</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Branch</label>
+              <select class="form-select">
+                <option>Zamalek</option>
+                <option>Maadi</option>
+                <option>New Cairo</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Special Requests</label>
+              <textarea class="form-control" rows="3" placeholder="Any dietary requirements or special occasions?"></textarea>
+            </div>
+            <div class="col-12 mt-2">
+              <button class="btn-submit">Confirm Reservation</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+    
+        <div class="col-lg-4">
+          <div class="footer-brand">Brew & Co.</div>
+          <p class="footer-desc">Cairo's favorite coffee house. Crafting moments, one cup at a time since 2018.</p>
+          <div class="social-links mt-3">
+            <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-tiktok"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <p class="footer-heading">Explore</p>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+          </ul>
+        </div>
+
+        
+        <div class="col-sm-6 col-lg-3">
+          <p class="footer-heading">Opening Hours</p>
+          <ul class="footer-links">
+            <li><a href="#">Mon – Fri &nbsp; 7:00 AM – 11:00 PM</a></li>
+            <li><a href="#">Saturday &nbsp; 8:00 AM – 12:00 AM</a></li>
+            <li><a href="#">Sunday &nbsp;&nbsp;&nbsp; 9:00 AM – 10:00 PM</a></li>
+          </ul>
+        </div>
+
+    
+        <div class="col-sm-6 col-lg-3">
+          <p class="footer-heading">Contact</p>
+          <ul class="footer-links">
+            <li><a href="tel:+20123456789"><i class="bi bi-telephone me-2"></i>+20 12 3456 7890</a></li>
+            <li><a href="mailto:hello@brewandco.eg"><i class="bi bi-envelope me-2"></i>hello@brewandco.eg</a></li>
+            <li><a href="#"><i class="bi bi-geo-alt me-2"></i>Zamalek, Cairo, Egypt</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2025 Brew & Co. All rights reserved. · Crafted with <i class="bi bi-heart-fill text-danger"></i> in Cairo
+      </div>
+    </div>
+  </footer>
+
+
+  <button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+<script src="js/script.js"></script>
+<script src="js/bootstrap.bundle.js"></script>
+
+</body>
+</html>
